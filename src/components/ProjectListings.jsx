@@ -1,14 +1,19 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useState, useRef } from 'react';
 import { getProjects, getProjectCount } from '../services/api';
 import ProjectListing from './ProjectListing';
 import Spinner from './Spinner';
 
 const ProjectListings = () => {
     const [projects, setProjects] = useState([]);
-    const [visibleProjects, setVisibleProjects] = useState(4); // State to track visible projects
-    const [totalProjects, setTotalProjects] = useState(0); // State for project count
+    const [visibleProjects, setVisibleProjects] = useState(4);
+    const [totalProjects, setTotalProjects] = useState(0);
     const [loading, setLoading] = useState(true);
-	const [isFadingIn, setIsFadingIn] = useState(false);
+    const [isFadingIn, setIsFadingIn] = useState(false);
+
+    // Ref to track the first newly loaded project
+    const firstNewProjectRef = useRef(null);
+    // Track the index where the new batch starts
+    const [scrollTargetIndex, setScrollTargetIndex] = useState(null);
 
     useEffect(() => {
         const fetchData = async () => {
@@ -18,7 +23,7 @@ const ProjectListings = () => {
                     getProjectCount(),
                 ]);
                 setProjects(projectData);
-                setTotalProjects(projectCount); // Set the total project count
+                setTotalProjects(projectCount);
             } catch (error) {
                 console.log('Error fetching data', error);
             } finally {
@@ -29,13 +34,28 @@ const ProjectListings = () => {
         fetchData();
     }, []);
 
-    // Handler to show more projects
+    // After visibleProjects updates, scroll to the first new project
+    useEffect(() => {
+        if (scrollTargetIndex !== null && firstNewProjectRef.current) {
+            // Offset a bit from the top so the project isn't flush against the viewport edge
+            const yOffset = -80;
+            const element = firstNewProjectRef.current;
+            const y = element.getBoundingClientRect().top + window.pageYOffset + yOffset;
+
+            window.scrollTo({ top: y, behavior: 'smooth' });
+        }
+    }, [visibleProjects, scrollTargetIndex]);
+
     const handleLoadMore = () => {
-		setIsFadingIn(false);
-		setTimeout(() => {
-            setVisibleProjects((prevVisible) => prevVisible + 4); // Load 4 more projects
-            setIsFadingIn(true); // Trigger animation
-        }, 100); // Small delay to allow new projects to render
+        setIsFadingIn(false);
+        // Capture the index of what will be the first new project
+        const newBatchStart = visibleProjects;
+        setScrollTargetIndex(newBatchStart);
+
+        setTimeout(() => {
+            setVisibleProjects((prevVisible) => prevVisible + 4);
+            setIsFadingIn(true);
+        }, 100);
     };
 
     return (
@@ -46,11 +66,11 @@ const ProjectListings = () => {
                         <Spinner />
                     ) : (
                         <>
-                            <div className="grid grid-cols-1 md:grid-cols-2 gap-10 lg:gap-16">
-                                
-								{projects.slice(0, visibleProjects).map((project, index) => (
+                            <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-12 lg:gap-20">
+                                {projects.slice(0, visibleProjects).map((project, index) => (
                                     <div
                                         key={project.id}
+                                        ref={index === scrollTargetIndex ? firstNewProjectRef : null}
                                         className={`${
                                             isFadingIn && index >= visibleProjects - 4
                                                 ? 'animate-fadeIn'

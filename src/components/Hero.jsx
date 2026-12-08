@@ -1,5 +1,5 @@
 const Hero = () => {
-	const title = "Front End Web Developer";
+	const title = "Frontend Engineer";
 	const text_1 = "Hello, I'm Tanya.";
 	const text_2 = "I create web experiences.";
 	const text_3 = "Here’s a\u00a0look at\u00a0some of\u00a0my\u00a0projects."

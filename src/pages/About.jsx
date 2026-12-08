@@ -7,7 +7,7 @@ const about = {
 	img: "",
 	intro_1: "Hi, I'm Tanya,",
 	introParagraph: [
-		"a Front End Web Developer based in London, UK, with a passion for creating seamless, user-friendly digital experiences.",
+		"a Frontend Engineer based in London, UK, with a passion for creating seamless, user-friendly digital experiences.",
 		"I specialise in building responsive and accessible websites and web apps using modern technologies like HTML5, CSS3, JavaScript, React.js, Node.js, Python, Django, and other.",
 		"I'm driven to deliver clean, efficient code and constantly explore new technologies to enhance performance and usability."
 	],
