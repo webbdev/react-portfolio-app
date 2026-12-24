@@ -66,7 +66,7 @@ button {
 	width: 100%;
 	opacity: 0;
 	transition: .5s ease;
-	background-color: #e1422c;
+	background-color: rgba(26, 26, 26, 0.9);
 }
 
 .project-card:hover .overlay {
