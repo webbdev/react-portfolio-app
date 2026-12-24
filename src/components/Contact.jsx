@@ -130,7 +130,7 @@ const Contact = () => {
 									onChange={handleChange}
 								/>
 								{errors.name && (
-									<p className="text-red text-xs mt-1">{errors.name}</p>
+									<p className="text-dark-red text-xs mt-1">{errors.name}</p>
 								)}
 							</div>
 							<div className="w-full md:w-1/2 px-2 mb-6 md:mb-0">
@@ -149,7 +149,7 @@ const Contact = () => {
 									onChange={handleChange}
 								/>
 								{errors.email && (
-									<p className="text-red text-xs mt-1">{errors.email}</p>
+									<p className="text-dark-red text-xs mt-1">{errors.email}</p>
 								)}
 							</div>
 						</div>
@@ -170,12 +170,12 @@ const Contact = () => {
 									onChange={handleChange}
 								/>
 								{errors.message && (
-									<p className="text-red text-xs mt-1">{errors.message}</p>
+									<p className="text-dark-red text-xs mt-1">{errors.message}</p>
 								)}
 							</div>
 							<div className="w-full md:w-1/4 px-2">
 								<button 
-									className="appearance-none border border-black bg-[#d13a25] hover:bg-black text-white text-[15px] md:text-[16px] py-2 w-full h-[42px] mt-4 md:mt-[28px]" 
+									className="appearance-none border border-black bg-dark-red hover:bg-black text-white text-[15px] md:text-[16px] py-2 w-full h-[42px] mt-4 md:mt-[28px]" 
 									type="submit"
 								>
 									Send

@@ -25,6 +25,7 @@ export default {
     extend: {
       colors: {
         'red': '#e1422c',
+        'dark-red': '#d13a25',
         'grey_1': '#fbfbfb',
         'grey_2': '#f6f6f6',
         'grey_3': '#969696',
