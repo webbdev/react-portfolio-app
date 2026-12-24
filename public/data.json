@@ -33,6 +33,7 @@
 				}
 			],
 			"url": "https://la-boulangerie.netlify.app/",
+			"github_url": "https://github.com/webbdev/la-boulangerie",
 			"tech_stack": "Next.js, React, Tailwind CSS, Sanity CMS, Python, FastAPI",
 			"key_features": [
 				"AI chat assistant that answers customer questions using the bakery's menu and prices.",
