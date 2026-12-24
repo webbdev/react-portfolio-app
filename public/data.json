@@ -1,54 +1,47 @@
 {
 	"projects": [
 		{
-			"id": 1,
-			"title": "La Perla",
-			"subtitle": "E-commerce Website",
-			"description": "Developed and enhanced the \u003Cstrong\u003EUX/UI\u003C/strong\u003E for \u003Cb\u003Elaperla.com\u003C/b\u003E, driving improved user engagement and satisfaction. Contributed to the project as a front-end developer, collaborating cross-functionally and ensuring feature delivery aligned with roadmap expectations. Leveraged modern technologies and Agile methodology to build responsive, user-friendly web experiences.",
-			"image_mini": "/images/project-laperla/pr-laperla-mini.jpg",
+			"id": 8,
+			"title": "La Boulangerie",
+			"subtitle": "Bakery & Café Website",
+			"description": "<b>\"La Boulangerie\"</b> is a responsive website for a neighbourhood bakery and café, built with <b>Next.js</b>, <b>React</b>, and <b>Tailwind CSS</b>. It presents the bakery's story, specials, gallery, and full menu, and includes <b>Margot</b>, an <b>AI chat assistant</b> that answers questions about the menu, allergens, opening hours, and pre-orders.",
+			"image_mini": "/images/project-la-boulangerie/pr-la-boulangerie-mini.jpg",
 			"images": [
 				{
-					"id": "laperla-1",
-					"image": "/images/project-laperla/pr-laperla-1.jpg"
+					"id": "la-boulangerie-1",
+					"image": "/images/project-la-boulangerie/pr-la-boulangerie-1.jpg"
 				},
 				{
-					"id": "laperla-2",
-					"image": "/images/project-laperla/pr-laperla-2.jpg"
+					"id": "la-boulangerie-2",
+					"image": "/images/project-la-boulangerie/pr-la-boulangerie-2.jpg"
 				},
 				{
-					"id": "laperla-3",
-					"image": "/images/project-laperla/pr-laperla-3.jpg"
+					"id": "la-boulangerie-3",
+					"image": "/images/project-la-boulangerie/pr-la-boulangerie-3.jpg"
 				},
 				{
-					"id": "laperla-4",
-					"image": "/images/project-laperla/pr-laperla-4.jpg"
+					"id": "la-boulangerie-4",
+					"image": "/images/project-la-boulangerie/pr-la-boulangerie-4.jpg"
 				},
 				{
-					"id": "laperla-5",
-					"image": "/images/project-laperla/pr-laperla-5.jpg"
+					"id": "la-boulangerie-5",
+					"image": "/images/project-la-boulangerie/pr-la-boulangerie-5.jpg"
 				},
 				{
-					"id": "laperla-6",
-					"image": "/images/project-laperla/pr-laperla-6.jpg"
-				},
-				{
-					"id": "laperla-7",
-					"image": "/images/project-laperla/pr-laperla-7.jpg"
-				},
-				{
-					"id": "laperla-8",
-					"image": "/images/project-laperla/pr-laperla-8.jpg"
+					"id": "la-boulangerie-6",
+					"image": "/images/project-la-boulangerie/pr-la-boulangerie-6.jpg"
 				}
 			],
-			"url": "https://laperla.com/",
-			"tech_stack": "BigCommerce, Stencil, HTML5, CSS3/SCSS/SASS, JavaScript (ES6+), jQuery, React, Handlebars.js, Storefront API, AJAX, JSON, Git",
+			"url": "https://la-boulangerie.netlify.app/",
+			"tech_stack": "Next.js, React, Tailwind CSS, Sanity CMS, Python, FastAPI",
 			"key_features": [
-				"Redesigned and enhanced website UX/UI for better usability.",
-				"Developed custom templates in BigCommerce stencil storefront based on PSD and Invision designs.",
-				"Developed new features and built responsive pixel-perfect web pages.",
-				"Conducted Accessibility, SEO, and performance audits to optimize site functionality.",
-				"Resolved usability issues through testing, bug fixing, and user feedback.",
-				"Delivered cohesive front-end solutions in collaboration with Product, Design, and Back-end teams."
+				"AI chat assistant that answers customer questions using the bakery's menu and prices.",
+				"Full menu page with categories, prices, and vegan and vegetarian labels.",
+				"Live opening status showing whether the bakery is open now.",
+				"Image carousels for bakery specials and the photo gallery.",
+				"Pre-order contact options by phone and email.",
+				"Responsive layout with a mobile navigation drawer.",
+				"Optimised, lazy-loaded images with Next.js."
 			]
 		},
 		
@@ -117,47 +110,54 @@
 		},
 		
 		{
-			"id": 8,
-			"title": "La Boulangerie",
-			"subtitle": "Bakery & Café Website",
-			"description": "<b>\"La Boulangerie\"</b> is a responsive website for a neighbourhood bakery and café, built with <b>Next.js</b>, <b>React</b>, and <b>Tailwind CSS</b>. It presents the bakery's story, specials, gallery, and full menu, and includes <b>Margot</b>, an <b>AI chat assistant</b> that answers questions about the menu, allergens, opening hours, and pre-orders.",
-			"image_mini": "/images/project-la-boulangerie/pr-la-boulangerie-mini.jpg",
+			"id": 1,
+			"title": "La Perla",
+			"subtitle": "E-commerce Website",
+			"description": "Developed and enhanced the \u003Cstrong\u003EUX/UI\u003C/strong\u003E for \u003Cb\u003Elaperla.com\u003C/b\u003E, driving improved user engagement and satisfaction. Contributed to the project as a front-end developer, collaborating cross-functionally and ensuring feature delivery aligned with roadmap expectations. Leveraged modern technologies and Agile methodology to build responsive, user-friendly web experiences.",
+			"image_mini": "/images/project-laperla/pr-laperla-mini.jpg",
 			"images": [
 				{
-					"id": "la-boulangerie-1",
-					"image": "/images/project-la-boulangerie/pr-la-boulangerie-1.jpg"
+					"id": "laperla-1",
+					"image": "/images/project-laperla/pr-laperla-1.jpg"
 				},
 				{
-					"id": "la-boulangerie-2",
-					"image": "/images/project-la-boulangerie/pr-la-boulangerie-2.jpg"
+					"id": "laperla-2",
+					"image": "/images/project-laperla/pr-laperla-2.jpg"
 				},
 				{
-					"id": "la-boulangerie-3",
-					"image": "/images/project-la-boulangerie/pr-la-boulangerie-3.jpg"
+					"id": "laperla-3",
+					"image": "/images/project-laperla/pr-laperla-3.jpg"
 				},
 				{
-					"id": "la-boulangerie-4",
-					"image": "/images/project-la-boulangerie/pr-la-boulangerie-4.jpg"
+					"id": "laperla-4",
+					"image": "/images/project-laperla/pr-laperla-4.jpg"
 				},
 				{
-					"id": "la-boulangerie-5",
-					"image": "/images/project-la-boulangerie/pr-la-boulangerie-5.jpg"
+					"id": "laperla-5",
+					"image": "/images/project-laperla/pr-laperla-5.jpg"
 				},
 				{
-					"id": "la-boulangerie-6",
-					"image": "/images/project-la-boulangerie/pr-la-boulangerie-6.jpg"
+					"id": "laperla-6",
+					"image": "/images/project-laperla/pr-laperla-6.jpg"
+				},
+				{
+					"id": "laperla-7",
+					"image": "/images/project-laperla/pr-laperla-7.jpg"
+				},
+				{
+					"id": "laperla-8",
+					"image": "/images/project-laperla/pr-laperla-8.jpg"
 				}
 			],
-			"url": "https://la-boulangerie.netlify.app/",
-			"tech_stack": "Next.js, React, Tailwind CSS, Sanity CMS, Python, FastAPI",
+			"url": "https://laperla.com/",
+			"tech_stack": "BigCommerce, Stencil, HTML5, CSS3/SCSS/SASS, JavaScript (ES6+), jQuery, React, Handlebars.js, Storefront API, AJAX, JSON, Git",
 			"key_features": [
-				"AI chat assistant that answers customer questions using the bakery's menu and prices.",
-				"Full menu page with categories, prices, and vegan and vegetarian labels.",
-				"Live opening status showing whether the bakery is open now.",
-				"Image carousels for bakery specials and the photo gallery.",
-				"Pre-order contact options by phone and email.",
-				"Responsive layout with a mobile navigation drawer.",
-				"Optimised, lazy-loaded images with Next.js."
+				"Redesigned and enhanced website UX/UI for better usability.",
+				"Developed custom templates in BigCommerce stencil storefront based on PSD and Invision designs.",
+				"Developed new features and built responsive pixel-perfect web pages.",
+				"Conducted Accessibility, SEO, and performance audits to optimize site functionality.",
+				"Resolved usability issues through testing, bug fixing, and user feedback.",
+				"Delivered cohesive front-end solutions in collaboration with Product, Design, and Back-end teams."
 			]
 		},
 		{
