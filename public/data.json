@@ -80,36 +80,28 @@
 			]
 		},
 		{
-			"id": 3,
-			"slug": "music-shop",
-			"title": "Music Shop",
-			"subtitle": "Store Landing Page",
-			"description": "<b>\"Music Shop\"</b> is a modern single-page website for a local music store. It provides essential information such as <b>address</b>, <b>services</b>, <b>product images</b>, and <b>pricing</b>, all in a responsive and lightweight design built with <b>React</b>, <b>Vite</b>, and <b>TypeScript</b>.",
-			"image_mini": "/images/project-music-shop/pr-music-shop-mini.jpg",
+			"id": 6,
+			"slug": "freshfood",
+			"title": "FreshFood",
+			"subtitle": "Food Delivery Landing Page",
+			"description": "Modern and responsive food delivery landing page built with React, TypeScript, Vite, and TailwindCSS.",
+			"image_mini": "/images/project-freshfood/pr-freshfood-mini.jpg",
 			"images": [
-				{
-					"id": "music-shop-1",
-					"image": "/images/project-music-shop/pr-music-shop-1.jpg"
-				},
-				{
-					"id": "music-shop-2",
-					"image": "/images/project-music-shop/pr-music-shop-2.jpg"
-				},
-				{
-					"id": "music-shop-3",
-					"image": "/images/project-music-shop/pr-music-shop-3.jpg"
-				}
+				{ "id": "freshfood-1", "image": "/images/project-freshfood/pr-freshfood-1.jpg" },
+				{ "id": "freshfood-2", "image": "/images/project-freshfood/pr-freshfood-2.jpg" },
+				{ "id": "freshfood-3", "image": "/images/project-freshfood/pr-freshfood-3.jpg" },
+				{ "id": "freshfood-4", "image": "/images/project-freshfood/pr-freshfood-4.jpg" }
 			],
-			"url": "https://musicshopmitino.ru/",
-			"tech_stack": "React, Vite, TypeScript (.tsx), SCSS/SASS, HTML/JSX",
+			"url": "https://fresh-food-delivery.netlify.app/",
+			"tech_stack": "React, TypeScript, Vite, TailwindCSS, React Router, Framer Motion, React Hook Form, Zod, shadcn/ui",
 			"key_features": [
-				"Single-page business card website for a local music store.",
-				"Displays essential store information such as address, services, pricing, and product images.",
-				"Fast and lightweight performance powered by Vite.",
-				"Strong typing and maintainability with TypeScript (.tsx).",
-				"Modern and professional styling with SCSS / SASS.",
-				"Responsive design optimized for desktop, tablet, and mobile devices.",
-				"Easy deployment to hosting platforms such as Netlify or GitHub Pages."
+				"Responsive design for all screen sizes and devices.",
+				"Smooth animations and scroll effects with Framer Motion.",
+				"Contact form with validation using React Hook Form and Zod.",
+				"Newsletter subscription form with opt-in checkbox and validation.",
+				"Smooth navigation and routing with React Router.",
+				"Reusable component-based architecture.",
+				"Clean and modern UI design with shadcn/ui."
 			]
 		},
 		
@@ -222,28 +214,36 @@
 			]
 		},
 		{
-			"id": 6,
-			"slug": "freshfood",
-			"title": "FreshFood",
-			"subtitle": "Food Delivery Landing Page",
-			"description": "Modern and responsive food delivery landing page built with React, TypeScript, Vite, and TailwindCSS.",
-			"image_mini": "/images/project-freshfood/pr-freshfood-mini.jpg",
+			"id": 3,
+			"slug": "music-shop",
+			"title": "Music Shop",
+			"subtitle": "Store Landing Page",
+			"description": "<b>\"Music Shop\"</b> is a modern single-page website for a local music store. It provides essential information such as <b>address</b>, <b>services</b>, <b>product images</b>, and <b>pricing</b>, all in a responsive and lightweight design built with <b>React</b>, <b>Vite</b>, and <b>TypeScript</b>.",
+			"image_mini": "/images/project-music-shop/pr-music-shop-mini.jpg",
 			"images": [
-				{ "id": "freshfood-1", "image": "/images/project-freshfood/pr-freshfood-1.jpg" },
-				{ "id": "freshfood-2", "image": "/images/project-freshfood/pr-freshfood-2.jpg" },
-				{ "id": "freshfood-3", "image": "/images/project-freshfood/pr-freshfood-3.jpg" },
-				{ "id": "freshfood-4", "image": "/images/project-freshfood/pr-freshfood-4.jpg" }
+				{
+					"id": "music-shop-1",
+					"image": "/images/project-music-shop/pr-music-shop-1.jpg"
+				},
+				{
+					"id": "music-shop-2",
+					"image": "/images/project-music-shop/pr-music-shop-2.jpg"
+				},
+				{
+					"id": "music-shop-3",
+					"image": "/images/project-music-shop/pr-music-shop-3.jpg"
+				}
 			],
-			"url": "https://fresh-food-delivery.netlify.app/",
-			"tech_stack": "React, TypeScript, Vite, TailwindCSS, React Router, Framer Motion, React Hook Form, Zod, shadcn/ui",
+			"url": "https://musicshopmitino.ru/",
+			"tech_stack": "React, Vite, TypeScript (.tsx), SCSS/SASS, HTML/JSX",
 			"key_features": [
-				"Responsive design for all screen sizes and devices.",
-				"Smooth animations and scroll effects with Framer Motion.",
-				"Contact form with validation using React Hook Form and Zod.",
-				"Newsletter subscription form with opt-in checkbox and validation.",
-				"Smooth navigation and routing with React Router.",
-				"Reusable component-based architecture.",
-				"Clean and modern UI design with shadcn/ui."
+				"Single-page business card website for a local music store.",
+				"Displays essential store information such as address, services, pricing, and product images.",
+				"Fast and lightweight performance powered by Vite.",
+				"Strong typing and maintainability with TypeScript (.tsx).",
+				"Modern and professional styling with SCSS / SASS.",
+				"Responsive design optimized for desktop, tablet, and mobile devices.",
+				"Easy deployment to hosting platforms such as Netlify or GitHub Pages."
 			]
 		},
 		
