@@ -76,7 +76,9 @@ const Project = () => {
                 const data = await response.json();
     
                 // Assuming the data contains a projects array
-                const projectSlugs = data.projects.map(project => project.slug);
+                const projectSlugs = data.projects
+                    .filter(project => !project.hidden)
+                    .map(project => project.slug);
     
                 const currentIndex = projectSlugs.indexOf(slug);
                 if (currentIndex !== -1) {

@@ -9,7 +9,7 @@ const DATA_URL = '/data.json';
 export const getProjects = async () => {
     try {
         const response = await axios.get(DATA_URL);
-        return response.data.projects;
+        return response.data.projects.filter(project => !project.hidden);
     } catch (error) {
         console.error('Error fetching projects:', error);
         return [];
@@ -19,7 +19,7 @@ export const getProjects = async () => {
 export const getProjectCount = async () => {
     try {
         const response = await axios.get(DATA_URL);
-        return response.data.projects.length; // Count number of projects    
+        return response.data.projects.filter(project => !project.hidden).length; // Count visible projects    
     } catch (error) {
         console.error('Error fetching project count:', error);
         return 0;

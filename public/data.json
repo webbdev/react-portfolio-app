@@ -250,6 +250,7 @@
 		{
 			"id": 7,
 			"slug": "my-reads",
+			"hidden": true,
 			"title": "My Reads",
 			"subtitle": "React App",
 			"description": "\u003Cb\u003E\"MyReads\"\u003C/b\u003E is a user-friendly bookshelf app that lets users organise their reading list by categorising books into shelves such as \u003Cb\u003ECurrently Reading\u003C/b\u003E, \u003Cb\u003EWant to Read\u003C/b\u003E, and \u003Cb\u003ERead\u003C/b\u003E. It provides seamless interactions using React and persists data via API integration.",
@@ -281,6 +282,7 @@
 		{
 			"id": 8,
 			"slug": "convertyhub",
+			"hidden": true,
 			"title": "ConvertyHub",
 			"subtitle": "Converter Hub App",
 			"description": "<b>\"ConvertyHub\"</b> is a responsive units, text, files converter app built with <b>React</b>, <b>Vite</b>, <b>TypeScript</b>, and <b>TailwindCSS</b>. It allows users to convert between different units with ease, while also providing <b>formulas</b>, <b>examples</b>, <b>short descriptions</b>, and even <b>fun facts</b> about certain units for a more engaging experience.",
