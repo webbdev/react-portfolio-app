@@ -15,13 +15,7 @@ const Footer = () => {
 						</Link>
 					</div>
 					<div className='w-full sm:w-1/3 mb-6 md:mb-11'>
-						<Link
-							to="https://www.linkedin.com/"
-							target='_blank'
-							rel='noreferrer noopener'
-						>
-							Linkedin
-						</Link>
+						<span>Linkedin</span>
 					</div>
 					<div className='w-full sm:w-1/3 mb-6 md:mb-11 sm:text-right'>
 						<Link
