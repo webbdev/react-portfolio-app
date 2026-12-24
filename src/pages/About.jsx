@@ -7,13 +7,13 @@ const about = {
 	img: "",
 	intro_1: "Hi, I'm Tanya,",
 	introParagraph: [
-		"a Frontend & Product Engineer based in London, UK, with a passion for creating seamless, user-friendly digital experiences.",
-		"I specialise in building responsive and accessible websites and web apps using modern technologies like HTML5, CSS3, JavaScript, React.js, Node.js, Python, Django, and other.",
-		"I'm driven to deliver clean, efficient code and constantly explore new technologies to enhance performance and usability."
+		"a Frontend & Product Engineer based in London, UK, with commercial experience creating seamless, user-friendly digital experiences.",
+		"I specialise in responsive, accessible websites and web apps built with React, Next.js and TypeScript. I turn designs into polished, fast interfaces that are easy to use on any device, from landing pages to full online stores.",
+		"I also build AI-powered features with Python, FastAPI and LLMs, including chat assistants and product recommendations, and I use automated tests to check that AI answers are accurate."
 	],
 	skillsLng: ['JavaScript', 'TypeScript', 'Node.js', 'Python', 'HTML5', 'CSS3'],
-	skillsFramework: ['React.js', 'Vue.js', 'jQuery', 'Django', 'Express.js', 'Tailwind\u00a0CSS'],
-	skillsOther: ['Git', 'MongoDB', 'SQL', 'APIs', 'Jest', 'VS\u00a0Code']
+	skillsFramework: ['React.js', 'Next.js', 'Vue.js', 'jQuery', 'Django', 'FastAPI', 'Express.js', 'Tailwind\u00a0CSS'],
+	skillsOther: ['Git', 'MongoDB', 'SQL', 'APIs', 'LLMs', 'Jest', 'VS\u00a0Code']
 }
 
 const About = () => {
