@@ -1,15 +1,15 @@
 import React, { useCallback, useEffect, useState } from 'react'
-import { useParams, useLoaderData, Link, useOutletContext } from 'react-router-dom'
+import { useParams, useLoaderData, Link, useOutletContext, redirect } from 'react-router-dom'
 import useEmblaCarousel from 'embla-carousel-react'
 import parse from 'html-react-parser'
 import { FaArrowRight } from 'react-icons/fa'
 import { TfiArrowCircleLeft, TfiArrowCircleRight } from "react-icons/tfi"
 
 const Project = () => {
-	const { id } = useParams();
+	const { slug } = useParams();
     const project = useLoaderData();
-    const [prevId, setPrevId] = useState(null);
-    const [nextId, setNextId] = useState(null);
+    const [prevSlug, setPrevSlug] = useState(null);
+    const [nextSlug, setNextSlug] = useState(null);
     const [emblaRef, emblaApi] = useEmblaCarousel({ loop: true });
     const [selectedIndex, setSelectedIndex] = useState(0);
     const [slidesCount, setSlidesCount] = useState(0);
@@ -58,7 +58,7 @@ const Project = () => {
             emblaApi.scrollTo(0);
             setSelectedIndex(0); // Reset the selected index
         }
-    }, [emblaApi, project, id]); // Run this effect when the project or id changes
+    }, [emblaApi, project, slug]); // Run this effect when the project or slug changes
 
     // Handle image load event
     const handleImageLoad = (index) => {
@@ -70,30 +70,30 @@ const Project = () => {
     };
 
     useEffect(() => {
-        const fetchProjectIds = async () => {
+        const fetchProjectSlugs = async () => {
             try {
                 const response = await fetch('/data.json');
                 const data = await response.json();
     
                 // Assuming the data contains a projects array
-                const projectIds = data.projects.map(project => project.id);
+                const projectSlugs = data.projects.map(project => project.slug);
     
-                const currentIndex = projectIds.indexOf(parseInt(id));
+                const currentIndex = projectSlugs.indexOf(slug);
                 if (currentIndex !== -1) {
-                    // Find previous and next IDs
-                    const prevIndex = (currentIndex - 1 + projectIds.length) % projectIds.length;
-                    const nextIndex = (currentIndex + 1) % projectIds.length;
+                    // Find previous and next slugs
+                    const prevIndex = (currentIndex - 1 + projectSlugs.length) % projectSlugs.length;
+                    const nextIndex = (currentIndex + 1) % projectSlugs.length;
     
-                    setPrevId(projectIds[prevIndex]);
-                    setNextId(projectIds[nextIndex]);
+                    setPrevSlug(projectSlugs[prevIndex]);
+                    setNextSlug(projectSlugs[nextIndex]);
                 }
             } catch (error) {
-                console.error('Failed to fetch project IDs', error);
+                console.error('Failed to fetch project slugs', error);
             }
         };
     
-        fetchProjectIds();
-    }, [id]);
+        fetchProjectSlugs();
+    }, [slug]);
 
 	return (
 		<div
@@ -233,17 +233,17 @@ const Project = () => {
 			</div>
 
 			<div className='flex justify-center mt-12 md:mt-16 mx-auto text-center text-[15px] md:text-[16px]'>
-                {prevId && (
+                {prevSlug && (
                     <Link
-                        to={`/${prevId}`}
+                        to={`/${prevSlug}`}
                         className="text-black bg-transparent hover:underline hover:underline-offset-2 border border-gray-300 px-9 py-2 transition-all mr-3"
                     >
                         Prev
                     </Link>
                 )}
-                {nextId && (
+                {nextSlug && (
                     <Link
-                        to={`/${nextId}`}
+                        to={`/${nextSlug}`}
                         className="text-black bg-transparent hover:underline hover:underline-offset-2 border border-gray-300 px-9 py-2 transition-all ml-3"
                     >
                         Next
@@ -255,7 +255,23 @@ const Project = () => {
 	)
 }
 
+// Projects used to have numbered URLs; keep links that were already shared working
+const legacySlugs = {
+  1: 'la-perla',
+  2: 'printerpix',
+  3: 'music-shop',
+  4: 'finova',
+  5: 'freshfood',
+  6: 'my-reads',
+  7: 'convertyhub',
+  8: 'la-boulangerie',
+};
+
 const projectLoader = async ({ params }) => {
+  if (legacySlugs[params.slug]) {
+    return redirect(`/${legacySlugs[params.slug]}`);
+  }
+
   // Fetch the data from the JSON file
   const response = await fetch('/data.json');
   const data = await response.json();
@@ -268,12 +284,12 @@ const projectLoader = async ({ params }) => {
     return {}; // Return empty if it's not an array
   }
 
-  // Find the project with the matching id
-  const projectData = data.projects.find(project => project.id === parseInt(params.id));
+  // Find the project with the matching slug
+  const projectData = data.projects.find(project => project.slug === params.slug);
   
   // Handle case where the project is not found
   if (!projectData) {
-    console.error("Project with id", params.id, "not found");
+    console.error("Project with slug", params.slug, "not found");
     return {}; // Return empty if project not found
   }
 

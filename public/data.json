@@ -2,6 +2,7 @@
 	"projects": [
 		{
 			"id": 1,
+			"slug": "la-boulangerie",
 			"title": "La Boulangerie",
 			"subtitle": "Bakery & Café Website",
 			"description": "<b>\"La Boulangerie\"</b> is a responsive website for a neighbourhood bakery and café, built with <b>Next.js</b>, <b>React</b>, and <b>Tailwind CSS</b>. It presents the bakery's story, specials, gallery, and full menu, and includes <b>Margot</b>, an <b>AI chat assistant</b> that answers questions about the menu, allergens, opening hours, and pre-orders.",
@@ -48,6 +49,7 @@
 		
 		{
 			"id": 2,
+			"slug": "printerpix",
 			"title": "Printerpix",
 			"subtitle": "E-commerce Platform for Personalized Photo Gifts",
 			"description": "\u003Cp\u003EWhile working at \u003Cstrong\u003EPrinterpix\u003C/strong\u003E, I contributed to improving the \u003Cstrong\u003Euser experience\u003C/strong\u003E and \u003Cstrong\u003Euser interface\u003C/strong\u003E of responsive e-commerce platform, Printerpix.co.uk, built on ASP.NET MVC. I developed engaging, marketing-focused pages using JavaScript, jQuery, Shopify and Liquid templates. Collaborated with cross-functional teams—including Product, Design, and Back-End Development. By following Agile methodologies, I helped streamline workflows and improve customer interactions.\r\n\u003C/p\u003E",
@@ -79,6 +81,7 @@
 		},
 		{
 			"id": 3,
+			"slug": "music-shop",
 			"title": "Music Shop",
 			"subtitle": "Store Landing Page",
 			"description": "<b>\"Music Shop\"</b> is a modern single-page website for a local music store. It provides essential information such as <b>address</b>, <b>services</b>, <b>product images</b>, and <b>pricing</b>, all in a responsive and lightweight design built with <b>React</b>, <b>Vite</b>, and <b>TypeScript</b>.",
@@ -112,6 +115,7 @@
 		
 		{
 			"id": 4,
+			"slug": "la-perla",
 			"title": "La Perla",
 			"subtitle": "E-commerce Website",
 			"description": "Developed and enhanced the \u003Cstrong\u003EUX/UI\u003C/strong\u003E for \u003Cb\u003Elaperla.com\u003C/b\u003E, driving improved user engagement and satisfaction. Contributed to the project as a front-end developer, collaborating cross-functionally and ensuring feature delivery aligned with roadmap expectations. Leveraged modern technologies and Agile methodology to build responsive, user-friendly web experiences.",
@@ -163,6 +167,7 @@
 		},
 		{
 			"id": 5,
+			"slug": "finova",
 			"title": "Finova",
 			"subtitle": "Financial Advisor Landing Page",
 			"description": "Responsive, animated landing page template for financial advisors. Built with React, TS, Vite, Tailwind CSS v4, and Motion.",
@@ -218,6 +223,7 @@
 		},
 		{
 			"id": 6,
+			"slug": "freshfood",
 			"title": "FreshFood",
 			"subtitle": "Food Delivery Landing Page",
 			"description": "Modern and responsive food delivery landing page built with React, TypeScript, Vite, and TailwindCSS.",
@@ -243,6 +249,7 @@
 		
 		{
 			"id": 7,
+			"slug": "my-reads",
 			"title": "My Reads",
 			"subtitle": "React App",
 			"description": "\u003Cb\u003E\"MyReads\"\u003C/b\u003E is a user-friendly bookshelf app that lets users organise their reading list by categorising books into shelves such as \u003Cb\u003ECurrently Reading\u003C/b\u003E, \u003Cb\u003EWant to Read\u003C/b\u003E, and \u003Cb\u003ERead\u003C/b\u003E. It provides seamless interactions using React and persists data via API integration.",
@@ -273,6 +280,7 @@
 		},
 		{
 			"id": 8,
+			"slug": "convertyhub",
 			"title": "ConvertyHub",
 			"subtitle": "Converter Hub App",
 			"description": "<b>\"ConvertyHub\"</b> is a responsive units, text, files converter app built with <b>React</b>, <b>Vite</b>, <b>TypeScript</b>, and <b>TailwindCSS</b>. It allows users to convert between different units with ease, while also providing <b>formulas</b>, <b>examples</b>, <b>short descriptions</b>, and even <b>fun facts</b> about certain units for a more engaging experience.",

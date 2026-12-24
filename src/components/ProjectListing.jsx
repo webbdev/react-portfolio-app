@@ -3,7 +3,7 @@ import React from 'react'
 const ProjectListing = ({ project }) => {
 	return (
 		<div className="project-card relative bg-white">
-			<a href={`/${project.id}`} className=''>
+			<a href={`/${project.slug}`} className=''>
 				<div>
 					<img 
 						src={project.image_mini} 
