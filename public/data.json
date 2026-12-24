@@ -13,6 +13,10 @@
 					"image": "/images/project-la-boulangerie/pr-la-boulangerie-1.jpg"
 				},
 				{
+					"id": "la-boulangerie-6",
+					"image": "/images/project-la-boulangerie/pr-la-boulangerie-6.jpg"
+				},
+				{
 					"id": "la-boulangerie-2",
 					"image": "/images/project-la-boulangerie/pr-la-boulangerie-2.jpg"
 				},
@@ -27,10 +31,6 @@
 				{
 					"id": "la-boulangerie-5",
 					"image": "/images/project-la-boulangerie/pr-la-boulangerie-5.jpg"
-				},
-				{
-					"id": "la-boulangerie-6",
-					"image": "/images/project-la-boulangerie/pr-la-boulangerie-6.jpg"
 				}
 			],
 			"url": "https://la-boulangerie.netlify.app/",
