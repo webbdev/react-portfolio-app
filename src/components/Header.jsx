@@ -141,7 +141,7 @@ const Header = ({ setIsFadingOut }) => {
 						onClick={toggleMenu}
 						aria-expanded={isOpen}
 						aria-label="Toggle Menu"
-						className={`md:hidden text-black focus:outline-none ${isOpen ? 'absolute top-6 right-8 text-white focus:outline-none transition-all' : ''}`}
+						className={`md:hidden text-black ${isOpen ? 'absolute top-6 right-8 text-white transition-all' : ''}`}
 					>
 					{isOpen ? (
 						<svg

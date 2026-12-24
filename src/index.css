@@ -42,6 +42,24 @@ main {
 a,
 button {
 	transition: all .5s ease;
+	-webkit-tap-highlight-color: rgba(225, 66, 44, 0.2);
+}
+
+/* Focus and text selection colours */
+::selection {
+	background-color: #f8c4bc;
+	color: #000;
+}
+
+a:focus-visible,
+button:focus-visible {
+	outline: 2px solid #e1422c;
+	outline-offset: 3px;
+}
+
+#contact input:focus {
+	border-color: #e1422c;
+	--tw-ring-color: #e1422c;
 }
 
 #header {
