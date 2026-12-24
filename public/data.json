@@ -4,8 +4,8 @@
 			"id": 1,
 			"slug": "la-boulangerie",
 			"title": "La Boulangerie",
-			"subtitle": "Bakery & Café Website",
-			"description": "<b>\"La Boulangerie\"</b> is a responsive website for a neighbourhood bakery and café, built with <b>Next.js</b>, <b>React</b>, and <b>Tailwind CSS</b>. It presents the bakery's story, specials, gallery, and full menu, and includes <b>Margot</b>, an <b>AI chat assistant</b> that answers questions about the menu, allergens, opening hours, and pre-orders.",
+			"subtitle": "Café Website with an AI Assistant",
+			"description": "<b>La Boulangerie</b> is a responsive website for a neighbourhood bakery and café, built with <b>Next.js</b>, <b>TypeScript</b> and <b>Tailwind CSS</b>. It includes <b>Margot</b>, an <b>AI chat assistant</b> that answers questions about the menu, allergens, opening hours and pre-orders.",
 			"image_mini": "/images/project-la-boulangerie/pr-la-boulangerie-mini.jpg",
 			"images": [
 				{
@@ -35,15 +35,14 @@
 			],
 			"url": "https://la-boulangerie.netlify.app/",
 			"github_url": "https://github.com/webbdev/la-boulangerie",
-			"tech_stack": "Next.js, React, Tailwind CSS, Sanity CMS, Python, FastAPI",
+			"tech_stack": "Next.js, React, TypeScript, Tailwind CSS, Sanity CMS, Python, FastAPI, Gemini API",
 			"key_features": [
-				"AI chat assistant that answers customer questions using the bakery's menu and prices.",
-				"Full menu page with categories, prices, and vegan and vegetarian labels.",
-				"Live opening status showing whether the bakery is open now.",
-				"Image carousels for bakery specials and the photo gallery.",
-				"Pre-order contact options by phone and email.",
-				"Responsive layout with a mobile navigation drawer.",
-				"Optimised, lazy-loaded images with Next.js."
+				"AI assistant built with FastAPI and Gemini that answers from the café's current menu, prices and opening hours.",
+				"27 automated tests for AI answers, including allergens and prompt injection. Improved the score from 19/27 to 27/27.",
+				"Automatic retries and backup answers if the AI service fails, plus rate limiting.",
+				"Editable content in Sanity, so the owner can update the menu and prices without a developer.",
+				"Full menu with vegan and vegetarian labels, and a live \"open now\" status.",
+				"Responsive layout with a mobile navigation drawer."
 			]
 		},
 		
