@@ -117,6 +117,50 @@
 		},
 		
 		{
+			"id": 8,
+			"title": "La Boulangerie",
+			"subtitle": "Bakery & Café Website",
+			"description": "<b>\"La Boulangerie\"</b> is a responsive website for a neighbourhood bakery and café, built with <b>Next.js</b>, <b>React</b>, and <b>Tailwind CSS</b>. It presents the bakery's story, specials, gallery, and full menu, and includes <b>Margot</b>, an <b>AI chat assistant</b> that answers questions about the menu, allergens, opening hours, and pre-orders.",
+			"image_mini": "/images/project-la-boulangerie/pr-la-boulangerie-mini.jpg",
+			"images": [
+				{
+					"id": "la-boulangerie-1",
+					"image": "/images/project-la-boulangerie/pr-la-boulangerie-1.jpg"
+				},
+				{
+					"id": "la-boulangerie-2",
+					"image": "/images/project-la-boulangerie/pr-la-boulangerie-2.jpg"
+				},
+				{
+					"id": "la-boulangerie-3",
+					"image": "/images/project-la-boulangerie/pr-la-boulangerie-3.jpg"
+				},
+				{
+					"id": "la-boulangerie-4",
+					"image": "/images/project-la-boulangerie/pr-la-boulangerie-4.jpg"
+				},
+				{
+					"id": "la-boulangerie-5",
+					"image": "/images/project-la-boulangerie/pr-la-boulangerie-5.jpg"
+				},
+				{
+					"id": "la-boulangerie-6",
+					"image": "/images/project-la-boulangerie/pr-la-boulangerie-6.jpg"
+				}
+			],
+			"url": "https://la-boulangerie.netlify.app/",
+			"tech_stack": "Next.js, React, Tailwind CSS, Sanity CMS, Python, FastAPI",
+			"key_features": [
+				"AI chat assistant that answers customer questions using the bakery's menu and prices.",
+				"Full menu page with categories, prices, and vegan and vegetarian labels.",
+				"Live opening status showing whether the bakery is open now.",
+				"Image carousels for bakery specials and the photo gallery.",
+				"Pre-order contact options by phone and email.",
+				"Responsive layout with a mobile navigation drawer.",
+				"Optimised, lazy-loaded images with Next.js."
+			]
+		},
+		{
 			"id": 4,
 			"title": "Finova",
 			"subtitle": "Financial Advisor Landing Page",
@@ -269,6 +313,5 @@
 				"Fast and lightweight performance powered by Vite + React."
 			]
 		}
-		
 	]
 }
