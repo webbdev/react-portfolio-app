@@ -289,8 +289,7 @@ const projectLoader = async ({ params }) => {
   
   // Handle case where the project is not found
   if (!projectData) {
-    console.error("Project with slug", params.slug, "not found");
-    return {}; // Return empty if project not found
+    throw new Response('Project not found', { status: 404 }); // Shows the Not Found page
   }
 
   return projectData; // Return the found project data
