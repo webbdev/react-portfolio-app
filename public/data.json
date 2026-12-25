@@ -4,8 +4,8 @@
 			"id": 1,
 			"slug": "la-boulangerie",
 			"title": "La Boulangerie",
-			"subtitle": "Café Website with an AI Assistant",
-			"description": "<b>La Boulangerie</b> is a responsive website for a neighbourhood bakery and café, built with <b>Next.js</b>, <b>TypeScript</b> and <b>Tailwind CSS</b>. It includes <b>Margot</b>, an <b>AI chat assistant</b> that answers questions about the menu, allergens, opening hours and pre-orders.",
+			"subtitle": "Café Website and Staff Dashboard with an AI Assistant",
+			"description": "<b>La Boulangerie</b> is a responsive website and staff dashboard for a neighbourhood bakery and café, built with <b>Next.js</b>, <b>TypeScript</b> and <b>Tailwind CSS</b>. <b>Margot</b>, an <b>AI chat assistant</b>, answers customers' questions about the menu, allergens and opening hours, and helps staff check today's stock, sales and orders. The dashboard uses sample data.",
 			"image_mini": "/images/project-la-boulangerie/pr-la-boulangerie-mini.jpg",
 			"images": [
 				{
@@ -15,6 +15,10 @@
 				{
 					"id": "la-boulangerie-6",
 					"image": "/images/project-la-boulangerie/pr-la-boulangerie-6.jpg"
+				},
+				{
+					"id": "la-boulangerie-7",
+					"image": "/images/project-la-boulangerie/pr-la-boulangerie-7.jpg"
 				},
 				{
 					"id": "la-boulangerie-2",
@@ -34,10 +38,13 @@
 				}
 			],
 			"url": "https://la-boulangerie.netlify.app/",
+			"dashboard_url": "https://la-boulangerie.netlify.app/dashboard",
 			"github_url": "https://github.com/webbdev/la-boulangerie",
 			"tech_stack": "Next.js, React, TypeScript, Tailwind CSS, Sanity CMS, Python, FastAPI, Gemini API",
 			"key_features": [
 				"AI assistant built with FastAPI and Gemini that answers from the café's current menu, prices and opening hours.",
+				"Staff dashboard with three screens: a daily overview with sales charts, an editable bake plan and an AI chat.",
+				"Separate AI assistants for customers and staff, so the public chat has no access to staff data.",
 				"27 automated tests for AI answers, including allergens and prompt injection. Improved the score from 19/27 to 27/27.",
 				"Automatic retries and backup answers if the AI service fails, plus rate limiting.",
 				"Editable content in Sanity, so the owner can update the menu and prices without a developer.",

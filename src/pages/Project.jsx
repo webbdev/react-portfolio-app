@@ -219,6 +219,18 @@ const Project = () => {
                             <FaArrowRight className="text-[12px] md:text-[14px] mt-[-2px] transition-transform duration-500 group-hover:translate-x-1 group-hover:scale-110" /> ]
                         </Link>
 
+                        {project.dashboard_url && (
+                            <a
+                                href={project.dashboard_url}
+                                target="_blank"
+                                rel="noreferrer noopener"
+                                className="uppercase font-medium flex w-fit items-center mt-4 md:px-4 lg:px-6 text-[14px] md:text-[16px] text-gray-800 hover:text-red transition-all duration-500 group"
+                            >
+                                [ <span className="mr-2">View the dashboard</span>{' '}
+                                <FaArrowRight className="text-[12px] md:text-[14px] mt-[-2px] transition-transform duration-500 group-hover:translate-x-1 group-hover:scale-110" /> ]
+                            </a>
+                        )}
+
                         {project.github_url && (
                             <a
                                 href={project.github_url}
