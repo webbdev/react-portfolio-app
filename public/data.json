@@ -248,7 +248,7 @@
 					"image": "/images/project-music-shop/pr-music-shop-3.jpg"
 				}
 			],
-			"url": "https://musicshopmitino.ru/",
+			"url": "https://musicshopmitino.netlify.app/",
 			"tech_stack": "React, Vite, TypeScript (.tsx), SCSS/SASS, HTML/JSX",
 			"key_features": [
 				"Single-page business card website for a local music store.",
