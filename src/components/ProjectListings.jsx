@@ -61,12 +61,12 @@ const ProjectListings = () => {
     return (
         <>
             <section id="projects" className="container">
-                <div className="mb-12 md:mb-20">
+                <div className="mb-12 md:mb-20 xl:mb-[6.5rem]">
                     {loading ? (
                         <Spinner />
                     ) : (
                         <>
-                            <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-12 lg:gap-20 xl:gap-28">
+                            <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-12 lg:gap-20 xl:gap-[6.5rem]">
                                 {projects.slice(0, visibleProjects).map((project, index) => (
                                     <div
                                         key={project.id}
