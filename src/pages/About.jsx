@@ -81,9 +81,9 @@ const About = () => {
 
 				<div className="grid md:grid-cols-3 gap-6 xl:gap-8">
 					<div className="bg-white border border-gray-100 shadow-sm hover:shadow-lg rounded-lg px-6 pt-9 lg:pt-12 pb-10 lg:pb-14 transition-shadow duration-500">
-						<div className='flex flex-col justify-center'>
-							<h3 className="text-lg text-center font-bold mb-5 lg:mb-6">Frontend</h3>
-							<div className='flex justify-center'>
+						<div className='flex flex-col justify-center pl-[14%] md:pl-0 lg:pl-[14%]'>
+							<h3 className="text-lg text-left font-bold mb-5 lg:mb-6">Frontend</h3>
+							<div className='flex justify-start'>
 								<ul className="grid gap-4 lg:gap-5 text-left">
 									{about.skillsFrontend.map((skill, index) =>
 										<li key={index} className="flex">
@@ -97,9 +97,9 @@ const About = () => {
 					</div>
 
 					<div className="bg-white border border-gray-100 shadow-sm hover:shadow-lg rounded-lg px-6 pt-9 lg:pt-12 pb-10 lg:pb-14 transition-shadow duration-300">
-						<div className='flex flex-col justify-center'>
-							<h3 className="text-lg text-center font-bold mb-5 lg:mb-6">Backend & AI</h3>
-							<div className='flex justify-center'>
+						<div className='flex flex-col justify-center pl-[14%] md:pl-0 lg:pl-[14%]'>
+							<h3 className="text-lg text-left font-bold mb-5 lg:mb-6">Backend & AI</h3>
+							<div className='flex justify-start'>
 								<ul className="grid gap-4 lg:gap-5 text-left">
 									{about.skillsBackend.map((skill, index) =>
 										<li key={index} className="flex">
@@ -113,9 +113,9 @@ const About = () => {
 					</div>
 
 					<div className="bg-white border border-gray-100 shadow-sm hover:shadow-lg rounded-lg px-6 pt-9 lg:pt-12 pb-10 lg:pb-14 transition-shadow duration-300">
-						<div className='flex flex-col justify-center'>
-							<h3 className="text-lg text-center font-bold mb-5 lg:mb-6">Tools & <span className="whitespace-nowrap">E-commerce</span></h3>
-							<div className='flex justify-center'>
+						<div className='flex flex-col justify-center pl-[14%] md:pl-0 lg:pl-[14%]'>
+							<h3 className="text-lg text-left font-bold mb-5 lg:mb-6">Tools & <span className="whitespace-nowrap">E-commerce</span></h3>
+							<div className='flex justify-start'>
 								<ul className="grid gap-4 lg:gap-5 text-left">
 									{about.skillsTools.map((skill, index) =>
 										<li key={index} className="flex">
