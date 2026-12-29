@@ -6,7 +6,7 @@ const Hero = () => {
 
 	return (
 		<section id="hero" className='container'>
-			<div className="pt-[70px] md:pt-[110px] mb-[44px] md:mb-[66px]"></div>
+			<div className="pt-[65px] md:pt-[110px] mb-[44px] md:mb-[66px]"></div>
 			<div className="">
 				<h1 className="max-w-[270px] sm:max-w-[100%] text-[16px] md:text-[22px] uppercase tracking-[3px] mb-7 md:mb-10"> 
 					{title}
