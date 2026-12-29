@@ -125,7 +125,7 @@
 		{
 			"id": 4,
 			"slug": "la-perla",
-			"tags": ["React", "BigCommerce", "TS/JS"],
+			"tags": ["AI", "React", "BigCommerce", "TS/JS"],
 			"title": "La Perla",
 			"subtitle": "E-commerce Website",
 			"description": "Developed and enhanced the \u003Cstrong\u003EUX/UI\u003C/strong\u003E for \u003Cb\u003Elaperla.com\u003C/b\u003E, driving improved user engagement and satisfaction. Contributed to the project as a front-end developer, collaborating cross-functionally and ensuring feature delivery aligned with roadmap expectations. Leveraged modern technologies and Agile methodology to build responsive, user-friendly web experiences.",
@@ -167,6 +167,7 @@
 			"url": "https://laperla.com/",
 			"tech_stack": "BigCommerce, Stencil, HTML5, CSS3/SCSS/SASS, JavaScript (ES6+), jQuery, React, Handlebars.js, Storefront API, AJAX, JSON, Git",
 			"key_features": [
+				"Integrated an AI-powered product recommendation engine into the storefront.",
 				"Redesigned and enhanced website UX/UI for better usability.",
 				"Developed custom templates in BigCommerce stencil storefront based on PSD and Invision designs.",
 				"Developed new features and built responsive pixel-perfect web pages.",
