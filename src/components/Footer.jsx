@@ -6,7 +6,7 @@ const Footer = () => {
 		<footer id='footer' className='container'>
 			<div className='w-full mx-auto text-center'>
 				<div className='flex flex-wrap mt-12 md:mt-16 text-[20px] sm:text-[30px]'>
-					<div className='w-full sm:w-1/3 mb-8 md:mb-11 sm:text-left'>
+					<div className='w-full sm:w-1/3 mb-6 md:mb-11 sm:text-left'>
 						<Link
 							to="mailto:forrwebdev@gmail.com"
 							target='_self'
