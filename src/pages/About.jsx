@@ -58,7 +58,7 @@ const About = () => {
 				<div className="lg:pl-6">
 					<div className="flex h-full">
 						<div className="md:mt-[5px] lg:mt-[10%] xl:mt-[15%]">
-							<h1 className="text-[30px] md:text-[46px] lg:text-[50px] mb-5 md:mb-6">
+							<h1 className="text-[28px] md:text-[46px] lg:text-[50px] mb-5 md:mb-6">
 								{about.intro_1}
 							</h1>
 							<div className="max-w-[90%]">
@@ -72,7 +72,7 @@ const About = () => {
 			</div>
 
 			<div id="skills" className="pt-12 md:pt-16 pb-16 md:pb-24">
-				<h2 className="group text-[30px] md:text-[46px] lg:text-[50px] mb-8 md:mb-10 text-center">
+				<h2 className="group text-[26px] md:text-[46px] lg:text-[50px] mb-8 md:mb-10 text-center">
 					<span className='relative'>
 						My Technical Skills
 						<span className="absolute left-0 -bottom-1 w-0 h-[2px] md:h-[4px] bg-red transition-all duration-300 group-hover:w-full"></span>

@@ -108,7 +108,7 @@ const Contact = () => {
 	return (
 		<section id='contact' className='container'>
 			<div className='border-t border-b border-black pt-12 md:pt-16 pb-10 md:pb-20 text-center'>
-				<h2 className='text-[32px] md:text-[46px] lg:text-[50px] text-center mb-12 md:mb-16'>
+				<h2 className='text-[30px] md:text-[46px] lg:text-[50px] text-center mb-12 md:mb-16'>
 					{title}
 				</h2>
 
