@@ -3,6 +3,7 @@
 		{
 			"id": 1,
 			"slug": "la-boulangerie",
+			"tags": ["FastAPI", "AI", "React", "Next.js", "Sanity", "TS/JS"],
 			"title": "La Boulangerie",
 			"subtitle": "Café Website and Staff Dashboard with an AI Assistant",
 			"description": "<b>La Boulangerie</b> is a responsive website and staff dashboard for a neighbourhood bakery and café, built with <b>Next.js</b>, <b>TypeScript</b> and <b>Tailwind CSS</b>. <b>Margot</b>, an <b>AI chat assistant</b>, answers customers' questions about the menu, allergens and opening hours, and helps staff check today's stock, sales and orders. The dashboard uses sample data.",
@@ -64,6 +65,7 @@
 		{
 			"id": 2,
 			"slug": "printerpix",
+			"tags": ["TS/JS"],
 			"title": "Printerpix",
 			"subtitle": "E-commerce Platform for Personalized Photo Gifts",
 			"description": "\u003Cp\u003EWhile working at \u003Cstrong\u003EPrinterpix\u003C/strong\u003E, I contributed to improving the \u003Cstrong\u003Euser experience\u003C/strong\u003E and \u003Cstrong\u003Euser interface\u003C/strong\u003E of responsive e-commerce platform, Printerpix.co.uk, built on ASP.NET MVC. I developed engaging, marketing-focused pages using JavaScript, jQuery, Shopify and Liquid templates. Collaborated with cross-functional teams—including Product, Design, and Back-End Development. By following Agile methodologies, I helped streamline workflows and improve customer interactions.\r\n\u003C/p\u003E",
@@ -96,6 +98,7 @@
 		{
 			"id": 6,
 			"slug": "freshfood",
+			"tags": ["React", "TS/JS"],
 			"title": "FreshFood",
 			"subtitle": "Food Delivery Landing Page",
 			"description": "Modern and responsive food delivery landing page built with React, TypeScript, Vite, and TailwindCSS.",
@@ -122,6 +125,7 @@
 		{
 			"id": 4,
 			"slug": "la-perla",
+			"tags": ["React", "BigCommerce", "TS/JS"],
 			"title": "La Perla",
 			"subtitle": "E-commerce Website",
 			"description": "Developed and enhanced the \u003Cstrong\u003EUX/UI\u003C/strong\u003E for \u003Cb\u003Elaperla.com\u003C/b\u003E, driving improved user engagement and satisfaction. Contributed to the project as a front-end developer, collaborating cross-functionally and ensuring feature delivery aligned with roadmap expectations. Leveraged modern technologies and Agile methodology to build responsive, user-friendly web experiences.",
@@ -174,6 +178,7 @@
 		{
 			"id": 5,
 			"slug": "finova",
+			"tags": ["React", "TS/JS"],
 			"title": "Finova",
 			"subtitle": "Financial Advisor Landing Page",
 			"description": "Responsive, animated landing page template for financial advisors. Built with React, TS, Vite, Tailwind CSS v4, and Motion.",
@@ -230,6 +235,7 @@
 		{
 			"id": 3,
 			"slug": "music-shop",
+			"tags": ["React", "TS/JS"],
 			"title": "Music Shop",
 			"subtitle": "Store Landing Page",
 			"description": "<b>\"Music Shop\"</b> is a modern single-page website for a local music store. It provides essential information such as <b>address</b>, <b>services</b>, <b>product images</b>, and <b>pricing</b>, all in a responsive and lightweight design built with <b>React</b>, <b>Vite</b>, and <b>TypeScript</b>.",
@@ -264,6 +270,7 @@
 		{
 			"id": 7,
 			"slug": "my-reads",
+			"tags": ["React", "TS/JS"],
 			"hidden": true,
 			"title": "My Reads",
 			"subtitle": "React App",
@@ -296,6 +303,7 @@
 		{
 			"id": 8,
 			"slug": "convertyhub",
+			"tags": ["React", "TS/JS"],
 			"hidden": true,
 			"title": "ConvertyHub",
 			"subtitle": "Converter Hub App",

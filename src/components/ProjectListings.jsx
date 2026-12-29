@@ -1,12 +1,15 @@
 import React, { useEffect, useState, useRef } from 'react';
-import { getProjects, getProjectCount } from '../services/api';
+import { getProjects } from '../services/api';
 import ProjectListing from './ProjectListing';
 import Spinner from './Spinner';
+
+// Each filter matches the "tags" of the projects in public/data.json
+const FILTERS = ['All', 'FastAPI', 'AI', 'React', 'Next.js', 'TS/JS', 'BigCommerce', 'Sanity'];
 
 const ProjectListings = () => {
     const [projects, setProjects] = useState([]);
     const [visibleProjects, setVisibleProjects] = useState(4);
-    const [totalProjects, setTotalProjects] = useState(0);
+    const [activeFilter, setActiveFilter] = useState('All');
     const [loading, setLoading] = useState(true);
     const [isFadingIn, setIsFadingIn] = useState(false);
 
@@ -18,12 +21,7 @@ const ProjectListings = () => {
     useEffect(() => {
         const fetchData = async () => {
             try {
-                const [projectData, projectCount] = await Promise.all([
-                    getProjects(),
-                    getProjectCount(),
-                ]);
-                setProjects(projectData);
-                setTotalProjects(projectCount);
+                setProjects(await getProjects());
             } catch (error) {
                 console.log('Error fetching data', error);
             } finally {
@@ -58,6 +56,19 @@ const ProjectListings = () => {
         }, 100);
     };
 
+    const handleFilter = (filter) => {
+        setActiveFilter(filter);
+        setVisibleProjects(4);
+        setIsFadingIn(false);
+        setScrollTargetIndex(null);
+    };
+
+    // "All" loads in batches; a filter shows every match at once
+    const isFiltered = activeFilter !== 'All';
+    const shownProjects = isFiltered
+        ? projects.filter((project) => project.tags?.includes(activeFilter))
+        : projects.slice(0, visibleProjects);
+
     return (
         <>
             <section id="projects" className="container">
@@ -66,8 +77,25 @@ const ProjectListings = () => {
                         <Spinner />
                     ) : (
                         <>
+                            <div role="group" aria-label="Filter projects" className="flex flex-wrap gap-4 mb-8 md:mb-14">
+                                {FILTERS.map((filter) => (
+                                    <button
+                                        key={filter}
+                                        type="button"
+                                        aria-pressed={activeFilter === filter}
+                                        onClick={() => handleFilter(filter)}
+                                        className={`border px-4 md:px-5 py-2 text-[15px] md:text-[16px] transition-colors ${
+                                            activeFilter === filter
+                                                ? 'bg-dark-red border-dark-red text-white'
+                                                : 'border-gray-300 hover:border-black'
+                                        }`}
+                                    >
+                                        {filter}
+                                    </button>
+                                ))}
+                            </div>
                             <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-12 lg:gap-20 xl:gap-[6.5rem]">
-                                {projects.slice(0, visibleProjects).map((project, index) => (
+                                {shownProjects.map((project, index) => (
                                     <div
                                         key={project.id}
                                         ref={index === scrollTargetIndex ? firstNewProjectRef : null}
@@ -81,7 +109,7 @@ const ProjectListings = () => {
                                     </div>
                                 ))}
                             </div>
-                            {visibleProjects < totalProjects && (
+                            {!isFiltered && visibleProjects < projects.length && (
                                 <div className="text-center mt-10 md:mt-12 lg:mt-16">
                                     <button
                                         onClick={handleLoadMore}
