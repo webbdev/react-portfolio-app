@@ -103,7 +103,7 @@ const Project = () => {
 				isFadingOut ? 'animate-fadeOut' : 'animate-fadeIn'
 			}`}
         >
-			<div className="pt-[70px] md:pt-[113px] mb-[34px] md:mb-[50px]"></div>
+			<div className="pt-[65px] md:pt-[113px] mb-[34px] md:mb-[50px]"></div>
 
 			{/* Spinner while images are loading */}
 			<div className='mb-6 md:mb-10'>
