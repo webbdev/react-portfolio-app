@@ -56,6 +56,18 @@ button {
 	transition: 0.5s ease;
 }
 
+/* The mobile menu is red, so its links stay white and the current page is underlined */
+@media (max-width: 767px) {
+	#header .navbar a:hover {
+		color: white;
+	}
+	#header .navbar a.active-link {
+		color: white;
+		text-decoration: underline;
+		text-underline-offset: 8px;
+	}
+}
+
 .project-card .overlay {
 	position: absolute;
 	top: 0;
