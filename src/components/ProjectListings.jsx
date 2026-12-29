@@ -3,9 +3,13 @@ import { getProjects, getProjectCount } from '../services/api';
 import ProjectListing from './ProjectListing';
 import Spinner from './Spinner';
 
+// Three cards per row from 1280px, so show full rows there
+const getBatchSize = () => (window.matchMedia('(min-width: 1280px)').matches ? 6 : 4);
+
 const ProjectListings = () => {
+    const [batchSize] = useState(getBatchSize);
     const [projects, setProjects] = useState([]);
-    const [visibleProjects, setVisibleProjects] = useState(4);
+    const [visibleProjects, setVisibleProjects] = useState(batchSize);
     const [totalProjects, setTotalProjects] = useState(0);
     const [loading, setLoading] = useState(true);
     const [isFadingIn, setIsFadingIn] = useState(false);
@@ -53,7 +57,7 @@ const ProjectListings = () => {
         setScrollTargetIndex(newBatchStart);
 
         setTimeout(() => {
-            setVisibleProjects((prevVisible) => prevVisible + 4);
+            setVisibleProjects((prevVisible) => prevVisible + batchSize);
             setIsFadingIn(true);
         }, 100);
     };
@@ -66,13 +70,13 @@ const ProjectListings = () => {
                         <Spinner />
                     ) : (
                         <>
-                            <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-12 lg:gap-20">
+                            <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-10 md:gap-12 lg:gap-20 xl:gap-12">
                                 {projects.slice(0, visibleProjects).map((project, index) => (
                                     <div
                                         key={project.id}
                                         ref={index === scrollTargetIndex ? firstNewProjectRef : null}
                                         className={`${
-                                            isFadingIn && index >= visibleProjects - 4
+                                            isFadingIn && index >= visibleProjects - batchSize
                                                 ? 'animate-fadeIn'
                                                 : ' '
                                         }`}
