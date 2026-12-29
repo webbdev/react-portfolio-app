@@ -61,7 +61,7 @@ const ProjectListings = () => {
     return (
         <>
             <section id="projects" className="container">
-                <div className="mb-12 md:mb-20">
+                <div className="mb-12 md:mb-20 xl:mb-[6.5rem]">
                     {loading ? (
                         <Spinner />
                     ) : (
