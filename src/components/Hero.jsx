@@ -1,7 +1,7 @@
 const Hero = () => {
 	const title = "Frontend & Product Engineer";
 	const text_1 = "Hello, I'm Tanya.";
-	const text_2 = "I create web experiences with a touch of AI.";
+	const text_2 = "I create web experiences with AI built in.";
 	const text_3 = "Here’s a\u00a0look at\u00a0some of\u00a0my\u00a0projects."
 
 	return (
