@@ -176,10 +176,10 @@ const Project = () => {
 					<div className='md:max-w-[92%] lg:max-w-[90%] mx-auto'>
                         <div className="mb-6 border-t border-b border-gray-300 text-[16px] md:text-[18px] pr-4 md:px-4 lg:px-6">
 							
-                            <h2 className="uppercase text-[28px] md:text-[36px] tracking-[1.5px] md:tracking-[2px] mt-8 md:mt-12 mb-2 md:mb-4 font-medium">
+                            <h2 className="uppercase text-[26px] md:text-[36px] tracking-[1.5px] md:tracking-[2px] mt-8 md:mt-12 mb-2 md:mb-4 font-medium">
                                 {project.title}
                             </h2>
-                            <h4 className="text-[20px] md:text-[22px] mb-6 md:mb-8 text-gray-600">
+                            <h4 className="text-[18px] md:text-[22px] mb-6 md:mb-8 text-gray-600">
                                 {project.subtitle}
                             </h4>
                             <div className="project-description leading-[1.8] md:leading-[2] text-[16px] md:text-[18px] mb-8 text-gray-700">
