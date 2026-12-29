@@ -67,7 +67,7 @@
 			"slug": "printerpix",
 			"tags": ["TS/JS"],
 			"title": "Printerpix",
-			"subtitle": "E-commerce Platform for Personalized Photo Gifts",
+			"subtitle": "E-commerce Platform for Personalised Photo Gifts",
 			"description": "\u003Cp\u003EWhile working at \u003Cstrong\u003EPrinterpix\u003C/strong\u003E, I contributed to improving the \u003Cstrong\u003Euser experience\u003C/strong\u003E and \u003Cstrong\u003Euser interface\u003C/strong\u003E of responsive e-commerce platform, Printerpix.co.uk, built on ASP.NET MVC. I developed engaging, marketing-focused pages using JavaScript, jQuery, Shopify and Liquid templates. Collaborated with cross-functional teams—including Product, Design, and Back-End Development. By following Agile methodologies, I helped streamline workflows and improve customer interactions.\r\n\u003C/p\u003E",
 			"image_mini": "/images/project-printerpix/pr-printerpix-mini.jpg",
 			"images": [
@@ -87,9 +87,9 @@
 			"url": "https://www.printerpix.co.uk/",
 			"tech_stack": "HTML5, CSS3/SASS/LESS, JavaScript (ES6+), jQuery, ASP.NET MVC, Shopify, Liquid Template, Mustache.js, JSON, API",
 			"key_features": [
-				"Fully responsive e-commerce platform tailored for a personalized shopping experience.",
-				"Built and optimized marketing pages, improving conversion rates and user engagement.",
-				"Integrated with Shopify and Liquid templates for dynamic, customizable storefronts.",
+				"Fully responsive e-commerce platform tailored for a personalised shopping experience.",
+				"Built and optimised marketing pages, improving conversion rates and user engagement.",
+				"Integrated with Shopify and Liquid templates for dynamic, customisable storefronts.",
 				"Implemented front-end enhancements to improve load time and usability.",
 				"Worked closely with the design team to ensure a visually cohesive, user-centric interface.",
 				"Delivered projects on time using Agile methodologies, maintaining a high standard of quality."
@@ -171,7 +171,7 @@
 				"Redesigned and enhanced website UX/UI for better usability.",
 				"Developed custom templates in BigCommerce stencil storefront based on PSD and Invision designs.",
 				"Developed new features and built responsive pixel-perfect web pages.",
-				"Conducted Accessibility, SEO, and performance audits to optimize site functionality.",
+				"Conducted Accessibility, SEO, and performance audits to optimise site functionality.",
 				"Resolved usability issues through testing, bug fixing, and user feedback.",
 				"Delivered cohesive front-end solutions in collaboration with Product, Design, and Back-end teams."
 			]
