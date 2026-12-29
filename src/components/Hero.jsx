@@ -6,12 +6,12 @@ const Hero = () => {
 
 	return (
 		<section id="hero" className='container'>
-			<div className="pt-[65px] md:pt-[110px] mb-[44px] md:mb-[66px]"></div>
+			<div className="pt-[67px] md:pt-[110px] mb-[44px] md:mb-[66px]"></div>
 			<div className="">
 				<h1 className="max-w-[270px] sm:max-w-[100%] text-[16px] md:text-[22px] uppercase tracking-[3px] mb-7 md:mb-10"> 
 					{title}
 				</h1>
-				<div className="sm:max-w-[80%] md:max-w-[690px] lg:max-w-full mb-11 md:mb-16">
+				<div className="sm:max-w-[80%] md:max-w-[690px] lg:max-w-full mb-12 md:mb-16">
 					<p className="text-[26px] xs:text-[28px] sm:text-[30px] md:text-[46px] lg:text-[42px] xl:text-[50px] max-w-[400px] md:max-w-full">
 						<span>{text_1}</span>
 						<br />
