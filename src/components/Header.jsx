@@ -75,7 +75,7 @@ const Header = ({ setIsFadingOut }) => {
 			}`}
 		>
 			<div className="container">
-				<div className="flex h-[70px] md:h-28 items-center justify-between border-b border-black text-[19px] md:text-[28px]">
+				<div className="flex h-[70px] md:h-28 items-center justify-between border-b border-black text-[24px] md:text-[28px]">
 					<div className="logo uppercase text-[18px] xs:text-[20px] md:text-[28px]">
 						<NavLink 
 							to="/"
@@ -95,7 +95,7 @@ const Header = ({ setIsFadingOut }) => {
 						<ul
 							className={`fixed inset-0 bg-gray-800 bg-opacity-[95%]
 								md:bg-transparent md:static flex flex-col md:flex-row md:justify-center items-center md:items-baseline 
-								pt-[50%] md:pt-0 space-y-8 md:space-y-0 md:space-x-8 lg:space-x-12 xl:space-x-16 
+								pt-[50%] md:pt-0 space-y-12 md:space-y-0 md:space-x-8 lg:space-x-12 xl:space-x-16 
 								text-center text-white md:text-black tracking-[1px] md:tracking-[1px] ${
 								isOpen ? 'block slideInRight' : 'slideOutRight md:flex'
 							}`}
