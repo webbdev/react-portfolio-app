@@ -27,7 +27,7 @@ const About = () => {
 	return (
 		<section
 			id="about"
-			className={`container !max-w-[1280px] text-[16px] md:text-[18px] leading-[1.6] ${
+			className={`container text-[16px] md:text-[18px] leading-[1.6] ${
 				isFadingOut ? 'animate-fadeOut' : 'animate-fadeIn'
 			}`}
 		>
