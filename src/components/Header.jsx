@@ -95,7 +95,7 @@ const Header = ({ setIsFadingOut }) => {
 						<ul
 							className={`fixed inset-0 bg-gray-800 bg-opacity-[95%]
 								md:bg-transparent md:static flex flex-col md:flex-row md:justify-center items-center md:items-baseline 
-								pt-[50%] md:pt-0 space-y-12 md:space-y-0 md:space-x-8 lg:space-x-12 xl:space-x-16 
+								pt-[50%] [@media(max-width:767px)_and_(max-height:500px)]:pt-[70px] md:pt-0 space-y-12 md:space-y-0 md:space-x-8 lg:space-x-12 xl:space-x-16 
 								text-center text-white md:text-black tracking-[1px] md:tracking-[1px] ${
 								isOpen ? 'block slideInRight' : 'slideOutRight md:flex'
 							}`}
