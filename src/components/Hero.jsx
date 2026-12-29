@@ -16,8 +16,8 @@ const Hero = () => {
 						<span>{text_1}</span>
 						<br />
 						<span>{text_2}</span>
-						<br className="hidden sm:inline" />
-						<span className="hidden sm:inline">{text_3}</span>
+						<br />
+						<span>{text_3}</span>
 					</p>
 				</div>
 			</div>
