@@ -77,7 +77,7 @@ const ProjectListings = () => {
                         <Spinner />
                     ) : (
                         <>
-                            <div role="group" aria-label="Filter projects" className="flex flex-wrap gap-4 mb-8 md:mb-14">
+                            <div role="group" aria-label="Filter projects" className="hidden sm:flex flex-wrap gap-4 mb-8 md:mb-14">
                                 {FILTERS.map((filter) => (
                                     <button
                                         key={filter}
