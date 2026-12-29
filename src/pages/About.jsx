@@ -16,6 +16,15 @@ const about = {
 	skillsTools: ['Git', 'Jest', 'Figma', 'Sanity', 'Shopify', 'BigCommerce', 'Accessibility']
 }
 
+// Drawn as an SVG because iPhones show the "✔" character as an emoji without our colour
+const SkillTick = () => (
+	<span className="shrink-0 flex items-center justify-center w-[22px] h-[22px] md:w-[25px] md:h-[25px] mt-[2px] mr-4 border-2 border-black rounded-full text-red">
+		<svg className="w-3 h-3 md:w-[14px] md:h-[14px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={4} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+			<path d="M4 13l5 6L20 5" />
+		</svg>
+	</span>
+)
+
 const About = () => {
 	const { isFadingOut } = useOutletContext() || {};
 	const [imageLoaded, setImageLoaded] = useState(false)
@@ -87,7 +96,7 @@ const About = () => {
 								<ul className="grid gap-4 lg:gap-5 text-left">
 									{about.skillsFrontend.map((skill, index) =>
 										<li key={index} className="flex">
-											<span className="shrink-0"><span className='border-2 border-black rounded-full w-4 h-4 text-[12px] md:text-[15px] text-red px-1 mr-4'>✔</span></span>
+											<SkillTick />
 											<span>{skill}</span>
 										</li>
 									)}
@@ -103,7 +112,7 @@ const About = () => {
 								<ul className="grid gap-4 lg:gap-5 text-left">
 									{about.skillsBackend.map((skill, index) =>
 										<li key={index} className="flex">
-											<span className="shrink-0"><span className='border-2 border-black rounded-full w-4 h-4 text-[12px] md:text-[15px] text-red px-1 mr-4'>✔</span></span>
+											<SkillTick />
 											<span>{skill}</span>
 										</li>
 									)}
@@ -119,7 +128,7 @@ const About = () => {
 								<ul className="grid gap-4 lg:gap-5 text-left">
 									{about.skillsTools.map((skill, index) =>
 										<li key={index} className="flex">
-											<span className="shrink-0"><span className='border-2 border-black rounded-full w-4 h-4 text-[12px] md:text-[15px] text-red px-1 mr-4'>✔</span></span>
+											<SkillTick />
 											<span>{skill}</span>
 										</li>
 									)}
